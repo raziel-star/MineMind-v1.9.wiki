@@ -30,10 +30,4 @@ This project combines a custom PyTorch AI model called **TorchMind** with a Mine
 
 ---
 
-## Installation and Setup
 
-1. **Clone the repository:**
-
-   ```bash
-   git clone https://github.com/yourusername/minecraft-ai-bot.git
-   cd minecraft-ai-bot
